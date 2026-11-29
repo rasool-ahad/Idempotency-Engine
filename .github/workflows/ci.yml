@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+      - name: Restore
+        run: dotnet restore Idempotent.Engine.sln
+      - name: Build
+        run: dotnet build Idempotent.Engine.sln --configuration Release --no-restore
+      - name: Test
+        run: dotnet test Idempotent.Engine.sln --configuration Release --no-build
