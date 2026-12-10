@@ -22,6 +22,7 @@
     <ProjectReference Include="..\..\src\Idempotent.Engine.Abstractions\Idempotent.Engine.Abstractions.csproj" />
     <ProjectReference Include="..\..\src\Idempotent.Engine.Core\Idempotent.Engine.Core.csproj" />
     <ProjectReference Include="..\..\src\Idempotent.Engine.AspNetCore\Idempotent.Engine.AspNetCore.csproj" />
+    <ProjectReference Include="..\..\src\Idempotent.Engine.Redis\Idempotent.Engine.Redis.csproj" />
   </ItemGroup>
 
 </Project>
