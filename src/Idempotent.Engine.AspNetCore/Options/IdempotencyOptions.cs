@@ -13,6 +13,8 @@ public sealed class IdempotencyOptions
     public int MaxRequestBodyBytes { get; set; } = 1_048_576;
     /// <summary>Gets or sets the maximum captured response body size in bytes.</summary>
     public int MaxResponseBodyBytes { get; set; } = 1_048_576;
+    /// <summary>Gets the request components used by the default fingerprint provider.</summary>
+    public IdempotencyFingerprintOptions Fingerprint { get; } = new();
     /// <summary>Gets or sets additional request headers included in the fingerprint.</summary>
     public IList<string> FingerprintHeaders { get; } = new List<string>();
     /// <summary>Gets or sets additional response headers persisted and replayed.</summary>
